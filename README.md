@@ -11,7 +11,7 @@ przypadkowej wiadomości na czacie zespół dostaje wspólny rytuał: każdy w
 minutę zostawia kilka osobistych słów, a jubilat czyta wszystko na swojej
 kartce.
 
-**Żywe demo: [do uzupełnienia po publikacji na Netlify]**
+**Żywe demo: [100lat.netlify.app](https://100lat.netlify.app)**
 
 Autor: **Tomasz Zapiór** ·
 [LinkedIn](https://www.linkedin.com/in/tomasz-zapi%C3%B3r)

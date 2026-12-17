@@ -11,7 +11,7 @@ chat message, the team gets a shared ritual: anyone can leave a few
 personal words in under a minute, and the celebrant reads everything on
 one card.
 
-**Live demo: [to be added after the Netlify deploy]**
+**Live demo: [100lat.netlify.app](https://100lat.netlify.app)**
 
 Author: **Tomasz Zapiór** ·
 [LinkedIn](https://www.linkedin.com/in/tomasz-zapi%C3%B3r)
