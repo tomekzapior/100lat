@@ -1,0 +1,39 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+coverage/
+dist
+dist-ssr
+.tmp/
+.env
+.env.*
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Dokumenty robocze zostają lokalnie. Publiczne są tylko pliki wymienione niżej.
+docs/*
+!docs/prd.md
+!docs/design-guide.md
+!docs/screens/
+docs/screens/*
+!docs/screens/home.jpg
+!docs/screens/profile.jpg
+!docs/screens/wishes.jpg
+!docs/screens/admin.jpg
