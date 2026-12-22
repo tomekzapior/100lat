@@ -37,3 +37,6 @@ docs/screens/*
 !docs/screens/profile.jpg
 !docs/screens/wishes.jpg
 !docs/screens/admin.jpg
+
+# Local Netlify folder
+.netlify
